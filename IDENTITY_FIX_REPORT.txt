@@ -1,0 +1,91 @@
+ASHIATO visitor identity repair — local verification report
+Date: 5 December 2026 (Asia/Calcutta)
+
+SOURCE AND SCOPE
+The supplied ashiato-2.0-complete.zip was extracted into ashiato-review/ashiato-2.0-main. The existing workspace application and its gatesync.db were not edited. The ZIP contained source code, not the deployed application's database. All execution tests used separate local SQLite databases with actual SQLAlchemy rows and FastAPI requests, not fallback/mock application data.
+
+CONFIRMED ROOT CAUSE
+Reproduced with the unmodified ZIP backend:
+  registered=Sunil; auth_user=usr-vis-01; sidebar_passport=Ananya Rao
+  unrelated attendee journey HTTP status=200
+1. POST /auth/login selected User.role == 'visitor' with .first(), returning the seeded shared account. POST /visits assigned current_user.id to every new visit.
+2. data/navigation.ts hardcoded /visitor/pass/VST-2026-084, /visitor/journey/VST-2026-084 and /visitor/checklist/VST-2026-084. The page's URL ID took precedence over the newly saved session ID. This directly explains why the previous sessionStorage-only fix failed.
+3. Pages also fell back to visits[0]. AuthContext, the shell and translated greetings displayed demo identity rather than the registered account.
+4. api.ts silently served local demo records on network/authentication failures; its default port disagreed with the documented backend port.
+5. GET /registrations returned all registrations. EventRegistration had no account ownership relationship. GET /attendees/{id}/journey and cancellation lacked visitor ownership checks.
+6. POST /visits/{id}/checklist committed completion before get_visit performed its ownership check. A 403 could therefore follow a successful unauthorized write. Template checklist submission also lacked target ownership checks.
+7. Event journey used events[0] rather than the selected attendee's event, and retained a global attendee ID across visitors. Mobile pages hardcoded the seeded visit ID too.
+
+CORRECTED IDENTITY MAPPING
+The existing User row is the account/profile in this schema; there is no separate visitor-profile table. User.id -> VisitRequest.visitor_user_id; VisitPass.visit_id -> VisitRequest.id; visit checklist status and audit events use the same visit ID.
+For events: User.id -> new RegistrationOwner.user_id -> EventRegistration.id -> EventRegistration.attendee_id -> Attendee.id -> AttendanceRecord.attendee_id, with the event ID retained separately.
+The new registration_owners and visitor_credentials tables are additive and created through existing Base.metadata.create_all startup. Existing rows are not reassigned based on names or email. Legacy event registrations without proven ownership remain available to staff and are not exposed to arbitrary visitor accounts.
+
+IMPLEMENTATION
+POST /visitors/register atomically creates a new account and visit, returns the persisted user/visit IDs and an account-bound token. POST /visits remains available for another visit associated with an existing authenticated account.
+Because the source has role-only demo login and no visitor password/account verification, returning visitors now use a private random sign-in code; only its SHA-256 digest is stored server-side. The confirmation page displays the code to save. Logout clears visitor identity/cache, and code-based login restores the same account and its registration selection. Blank visitor login creates a fresh empty account, never the first seeded user.
+Visitor requests fail closed on network/auth errors. Navigation is identity-free and resolves the current backend-issued selection. Query keys include account/record identity, stale responses are rejected on account changes, and local checklist selections reset per visit. Pending event registrations are polled until approval resolves their attendee ID. Explicit visit selections are accepted only after a successful owned-record response.
+Mobile registration uses the same backend contract, removes fixed visit IDs, guards late responses, and stores the session using Expo SecureStore (sessionStorage for Expo web). Returning visitors can restore using their private code.
+Staff demo workflows, event creation/configuration and checkpoint processing remain in place.
+Diagnostics are opt-in: IDENTITY_DEBUG=1 on the backend and VITE_IDENTITY_DEBUG=1 in a development frontend. Logs contain IDs, request correlation, paths/status; no access tokens, sign-in codes, passwords, or request/response bodies. Frontend diagnostics are disabled in production builds.
+
+ACTUAL TEST RESULTS
+Unmodified backend reproduction: confirmed Sunil registration still exposed Ananya's seeded passport and an unrelated attendee journey.
+Backend full suite: 14 passed. Includes real persisted registrations for Sunil, Ananya Rao and Rahul; unique IDs; owned visit/passport/journey reads; empty/pending records; switch order Sunil -> Rahul -> Sunil -> Ananya -> Rahul; private-code re-login; unauthorized reads, checklist writes and cancellations rejected before commit; independent checklist updates; Sunil checkpoint scan leaves others unchanged; existing seeded Ananya visit preserved.
+One recorded API test run returned:
+Sunil: user usr-vis-2f46b9b8f82ffca71d34c6bcba7dd290; visit VST-2026-54A4; registration REG-2DDA20; attendee ATT-2026-308-DD.
+Ananya Rao (new test registration): user usr-vis-c2ad7d6a74cf1b80f80593985670d1f6; visit VST-2026-48DF; registration REG-3E06C9; attendee ATT-2026-366-30.
+Rahul: user usr-vis-0a9253127d6ce6dc554a71f60d21fe32; visit VST-2026-87B9; registration REG-9D966B; attendee ATT-2026-885-D6.
+IDs vary per test run; no real pre-existing visitor records were used as test subjects.
+Web unit tests: 6 passed, including persistence, obsolete key handling, network failure without fallback, and rejection of delayed responses from a previous account.
+Browser (headless Microsoft Edge, actual local backend): passed all three registrations, sidebar Digital Passport/NextStep/Safety Checklist, refresh, empty event journey, independent checklist submissions, manual host approval, correct event checkpoints, and all five logout/code-login switches with restored visit and event registration IDs.
+Web and mobile TypeScript checks: passed. Production web build: passed. ESLint: zero errors, two existing warnings (LocaleContext fast refresh and SecurityScanPage hook dependency). Build reports existing large-chunk advisories. Backend emits a TestClient deprecation warning.
+
+REMAINING LIMITS
+No deployed server/database was provided or tested. This is a verified local repair, not confirmation of a production deployment. Native Android/iOS execution was not available; mobile changes were type-checked.
+The inherited staff login remains role-only demo access. Visitor-token ownership isolation is tested, but this app is not production-authentication hardened while anyone can request a staff role token. The change does not claim to fix that broader authorization architecture.
+Legacy registrations have no trustworthy historical owner mapping. They are preserved, not automatically claimed by a matching name/email. A returning visitor must save the new private code; existing demo visitors cannot recover legacy rows through an invented mapping.
+No outstanding failing tests in the checks above.
+
+RUN AND REPRODUCE
+Use the corrected project folder, not the original workspace app. Install backend/requirements.txt and run uvicorn app.main:app from backend (default port 8000). In apps/web run npm ci and npm run dev; default API is now http://127.0.0.1:8000, overridable by VITE_API_BASE_URL. In apps/mobile run npm ci after the SecureStore dependency change.
+For backend tests, ALWAYS set DATABASE_URL to a disposable test database (for example sqlite:///./identity-test.db); existing suite fixtures reset that database. Run python -m pytest tests -q from backend. Never point these tests at visitor data you need to keep.
+For browser tests, start a separate API on port 8017 using a disposable test database, and Vite on port 5187 with VITE_API_BASE_URL=http://127.0.0.1:8017. Run node tests/visitorIdentity.e2e.cjs from apps/web. Microsoft Edge must be installed. IDENTITY_WEB_URL and IDENTITY_API_URL override test origins. The browser test creates its own visitors/events and uses the normal approval workflow.
+
+EXACT MODIFIED/ADDED SOURCE FILES (relative to corrected project)
+apps/mobile/app/visitor/checklist.tsx
+apps/mobile/app/visitor/journey.tsx
+apps/mobile/app/visitor/pass.tsx
+apps/mobile/app/visitor/register.tsx
+apps/mobile/package-lock.json
+apps/mobile/package.json
+apps/mobile/src/lib/api.ts
+apps/web/package-lock.json
+apps/web/package.json
+apps/web/src/app/router.tsx
+apps/web/src/contexts/AuthContext.tsx
+apps/web/src/contexts/LocaleContext.tsx
+apps/web/src/data/navigation.ts
+apps/web/src/features/public/LoginPage.tsx
+apps/web/src/features/visitor/pages/VisitorChecklistPage.tsx
+apps/web/src/features/visitor/pages/VisitorConfirmationPage.tsx
+apps/web/src/features/visitor/pages/VisitorEventsPage.tsx
+apps/web/src/features/visitor/pages/VisitorHistoryPage.tsx
+apps/web/src/features/visitor/pages/VisitorHomePage.tsx
+apps/web/src/features/visitor/pages/VisitorJourneyPage.tsx
+apps/web/src/features/visitor/pages/VisitorNextStepPage.tsx
+apps/web/src/features/visitor/pages/VisitorPassPage.tsx
+apps/web/src/features/visitor/pages/VisitorRegisterPage.tsx
+apps/web/src/hooks/useGatesyncApi.ts
+apps/web/src/layouts/ApplicationShell.tsx
+apps/web/src/lib/api.ts
+apps/web/src/lib/visitorSession.test.ts
+apps/web/src/lib/visitorSession.ts
+apps/web/tests/visitorIdentity.e2e.cjs
+backend/app/api/v1.py
+backend/app/main.py
+backend/app/models/entities.py
+backend/app/schemas/api.py
+backend/tests/test_visitor_identity.py
+
+Additional delivery files: IDENTITY_FIX_REPORT.txt and identity-fix.patch.

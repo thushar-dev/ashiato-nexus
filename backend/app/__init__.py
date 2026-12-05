@@ -1,0 +1,1 @@
+"""GATESYNC FastAPI backend package."""

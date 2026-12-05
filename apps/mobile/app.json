@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "GATESYNC",
+    "slug": "gatesync-mobile",
+    "version": "0.1.0",
+    "scheme": "gatesync",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.hyperion.gatesync",
+      "infoPlist": {
+        "NSCameraUsageDescription": "GATESYNC uses the camera to scan visitor Digital Passports and laboratory asset QR codes."
+      }
+    },
+    "android": {
+      "package": "com.hyperion.gatesync",
+      "permissions": ["android.permission.CAMERA"]
+    },
+    "plugins": ["expo-router", "expo-camera"]
+  }
+}

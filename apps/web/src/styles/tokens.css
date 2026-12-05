@@ -1,0 +1,104 @@
+/*
+ * ASHIATO Spatial Glass Design Tokens
+ * Warm Sand & Espresso foundations, Restrained Jade highlights, specular glass rims (no background image).
+ */
+:root {
+  --ink: #25201e;
+  --slate: #423731;
+  --deep-blue: #1e7461;
+  --nile: #75dac0;
+  --sea-green: #09644f;
+  --teal: #09644f;
+  --ivory: #fffaf5;
+  --paper: #fff9f3;
+  --lemon: #e8d98b;
+  --neutral: #6e5f56;
+  --danger: #a43c27;
+  --warning: #996300;
+
+  /* Espresso / Brown Theme Surfaces (Only Theme) */
+  --bg-page: #1d1614;
+  --bg-surface: #3b302c;
+  --bg-surface-elevated: #493b36;
+  --bg-subtle: rgba(245, 226, 212, 0.12);
+  --bg-sidebar: #16100e;
+  --text-primary: #fff6e9;
+  --text-secondary: #e5d5c7;
+  --text-muted: #b8a395;
+  --border-subtle: rgba(243, 221, 198, 0.18);
+  --border-strong: rgba(243, 221, 198, 0.28);
+  --accent-primary: #75dac0;
+  --accent-primary-hover: #90e4ce;
+  --accent-secondary: #3a9381;
+  --accent-soft: rgba(117, 218, 192, 0.14);
+  --highlight-soft: rgba(241, 190, 88, 0.14);
+  --shadow-card: 0 6px 18px rgba(10, 4, 3, 0.28);
+  --shadow-elevated: 0 22px 72px rgba(10, 4, 3, 0.48);
+
+  /* Spatial Glass Tokens (Espresso) */
+  --gd-rim: rgba(255, 236, 212, 0.28);
+  --gd-edge-light: rgba(255, 242, 225, 0.44);
+  --gd-edge-shade: rgba(11, 6, 5, 0.34);
+  --gd-gloss: rgba(255, 237, 213, 0.13);
+  --gd-frame: rgba(42, 31, 29, 0.56);
+  --gd-rail: rgba(45, 32, 30, 0.64);
+  --gd-card: rgba(47, 36, 34, 0.58);
+  --gd-card-light: rgba(106, 88, 81, 0.30);
+  --gd-raised: rgba(80, 67, 61, 0.84);
+  --gd-inner: rgba(78, 61, 56, 0.50);
+  --gd-primary: #f3ddca;
+  --gd-primary-ink: #231a16;
+  --gd-pick: #f9eee0;
+  --gd-pick-ink: #241b17;
+
+  --glass-bg: var(--gd-card);
+  --glass-bg-strong: var(--gd-rail);
+  --glass-edge: var(--gd-rim);
+  --glass-edge-hi: var(--gd-edge-light);
+  --glass-shadow: inset 0 1px 1px var(--gd-edge-light), inset 0 -1px 1px var(--gd-edge-shade), 0 8px 22px rgba(10, 4, 3, 0.32);
+  --glass-canvas: radial-gradient(ellipse at 10% 5%, #3a2d27 0%, transparent 58%), radial-gradient(ellipse at 92% 45%, #271e1b 0%, transparent 54%), #1d1614;
+}
+
+.dark {
+  /* Dark Theme Surfaces */
+  --bg-page: #1d1614;
+  --bg-surface: #3b302c;
+  --bg-surface-elevated: #493b36;
+  --bg-subtle: rgba(245, 226, 212, 0.12);
+  --bg-sidebar: #16100e;
+  --text-primary: #fff6e9;
+  --text-secondary: #e5d5c7;
+  --text-muted: #b8a395;
+  --border-subtle: rgba(243, 221, 198, 0.18);
+  --border-strong: rgba(243, 221, 198, 0.28);
+  --accent-primary: #75dac0;
+  --accent-primary-hover: #90e4ce;
+  --accent-secondary: #3a9381;
+  --accent-soft: rgba(117, 218, 192, 0.14);
+  --highlight-soft: rgba(241, 190, 88, 0.14);
+  --shadow-card: 0 6px 18px rgba(10, 4, 3, 0.28);
+  --shadow-elevated: 0 22px 72px rgba(10, 4, 3, 0.48);
+
+  /* Spatial Glass Tokens (Dark) */
+  --gd-rim: rgba(255, 236, 212, 0.28);
+  --gd-edge-light: rgba(255, 242, 225, 0.44);
+  --gd-edge-shade: rgba(11, 6, 5, 0.34);
+  --gd-gloss: rgba(255, 237, 213, 0.13);
+  --gd-frame: rgba(42, 31, 29, 0.56);
+  --gd-rail: rgba(45, 32, 30, 0.64);
+  --gd-card: rgba(47, 36, 34, 0.58);
+  --gd-card-light: rgba(106, 88, 81, 0.30);
+  --gd-raised: rgba(80, 67, 61, 0.84);
+  --gd-inner: rgba(78, 61, 56, 0.50);
+  --gd-primary: #f3ddca;
+  --gd-primary-ink: #231a16;
+  --gd-pick: #f9eee0;
+  --gd-pick-ink: #241b17;
+
+  --glass-bg: var(--gd-card);
+  --glass-bg-strong: var(--gd-rail);
+  --glass-edge: var(--gd-rim);
+  --glass-edge-hi: var(--gd-edge-light);
+  --glass-shadow: inset 0 1px 1px var(--gd-edge-light), inset 0 -1px 1px var(--gd-edge-shade), 0 8px 22px rgba(10, 4, 3, 0.32);
+  --glass-canvas: radial-gradient(ellipse at 10% 5%, #3a2d27 0%, transparent 58%), radial-gradient(ellipse at 92% 45%, #271e1b 0%, transparent 54%), #1d1614;
+}
