@@ -10,3 +10,5 @@
 - **Phase 4:** Server-side `FreeLLMAPI` adapter with timeout/retry/fallback, AI Morning Briefing, role-scoped AI Compliance Copilot with prompt-injection guardrails, and Markdown Operational Reports.
 - **Phase 5:** English, Kannada, and Hindi localization, progressive voice-assisted registration, Vite chunking, Vitest unit tests, and responsive QA (`360px` & `1440px`).
 - **Phase 6:** Expo + React Native + Expo Router mobile app (`apps/mobile/`) sharing the exact same FastAPI `/api/v1/*` backend and design tokens.
+
+[Documentation index](README.md)

@@ -1,3 +1,4 @@
+// Web route: /visitor/journey/:id?
 import { useVisitorSession } from '@/lib/visitorSession';
 import { Link, useParams } from 'react-router-dom';
 import { CheckCircle2, Circle, Clock, XCircle } from 'lucide-react';

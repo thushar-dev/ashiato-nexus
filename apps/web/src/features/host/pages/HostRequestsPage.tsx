@@ -1,3 +1,4 @@
+// Web route: /host/requests
 import { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { ApplicationShell } from '@/layouts/ApplicationShell';

@@ -1,3 +1,4 @@
+// Web route: /lab/checklists
 import React, { useState } from 'react';
 import { CheckCircle2, ClipboardCheck, X } from 'lucide-react';
 import { ApplicationShell } from '@/layouts/ApplicationShell';

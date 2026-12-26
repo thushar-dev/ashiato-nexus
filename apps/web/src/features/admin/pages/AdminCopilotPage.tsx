@@ -1,3 +1,4 @@
+// Web route: /admin/copilot
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { Bot, Send } from 'lucide-react';

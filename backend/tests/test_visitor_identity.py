@@ -1,3 +1,4 @@
+# Regression tests for visitor identity.
 """Real API/SQLAlchemy isolation regression; run only against a disposable test DB."""
 from datetime import datetime, timedelta, timezone
 import json

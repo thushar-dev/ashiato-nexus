@@ -1,3 +1,4 @@
+// Web route: /visitor/nextstep
 import { useVisitorSession } from '@/lib/visitorSession';
 import { useSearchParams } from 'react-router-dom';
 import { useQuery } from '@tanstack/react-query';

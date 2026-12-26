@@ -1,3 +1,4 @@
+// Web route: /visitor/confirmation/:id?
 import { useVisitorSession } from '@/lib/visitorSession';
 import { Link, useParams } from 'react-router-dom';
 import { CheckCircle2, Route } from 'lucide-react';

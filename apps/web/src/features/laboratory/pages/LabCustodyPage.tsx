@@ -1,3 +1,4 @@
+// Web route: /lab/custody
 import React, { useState } from 'react';
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import { AlertTriangle, CheckCircle2, Package, RotateCcw } from 'lucide-react';

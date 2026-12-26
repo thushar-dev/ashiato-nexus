@@ -1,3 +1,4 @@
+// Expo Router route: /visitor/pass
 import { useEffect, useState } from 'react';
 import { ScrollView, StyleSheet, Text, View } from 'react-native';
 import { mobileApi, useActiveVisitId, restoreMobileSession } from '@/lib/api';

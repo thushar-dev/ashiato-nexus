@@ -1,3 +1,4 @@
+// Web route: /admin/events
 import { useState } from 'react';
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import { Ban, Calendar, CheckCircle2, QrCode, ShieldAlert } from 'lucide-react';

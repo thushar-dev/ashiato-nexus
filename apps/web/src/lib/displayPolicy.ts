@@ -1,3 +1,4 @@
+// Used by VisitorJourneyPage.tsx, ApplicationShell.tsx, displayPolicy.test.ts.
 /**
  * Global Display Policy for AEGIS ONE / ASHIATO.
  *

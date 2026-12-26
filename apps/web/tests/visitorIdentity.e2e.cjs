@@ -1,3 +1,4 @@
+// End-to-end checks for visitor identity.
 const { chromium } = require('playwright');
 const assert = require('node:assert/strict');
 const webOrigin = process.env.IDENTITY_WEB_URL || 'http://127.0.0.1:5187';

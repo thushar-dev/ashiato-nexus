@@ -1,3 +1,4 @@
+// Mount the React application in the root element from index.html.
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 import '@fontsource-variable/manrope';

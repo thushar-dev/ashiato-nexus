@@ -1,3 +1,4 @@
+// ASHIATO web — analytics drag and drop dashboard.
 /* eslint-disable */
 // @ts-nocheck
 "use client";

@@ -1,3 +1,4 @@
+// Expo Router route: /host/requests
 import { useEffect, useState } from 'react';
 import { ScrollView, StyleSheet, Text, TouchableOpacity, View } from 'react-native';
 import { mobileApi } from '@/lib/api';

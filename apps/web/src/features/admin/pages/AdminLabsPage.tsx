@@ -1,3 +1,4 @@
+// Web route: /admin/labs
 import { useState } from 'react';
 import {
   Area,

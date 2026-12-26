@@ -1,3 +1,4 @@
+# Application settings.
 import os
 
 

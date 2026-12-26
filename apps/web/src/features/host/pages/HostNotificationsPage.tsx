@@ -1,3 +1,4 @@
+// Web route: /host/notifications
 import { Bell } from 'lucide-react';
 import { ApplicationShell } from '@/layouts/ApplicationShell';
 import { PageHeader } from '@/components/ui/PageHeader';

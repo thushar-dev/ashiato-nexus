@@ -88,3 +88,5 @@ For a 24-hour hackathon:
 - 22–24h: demo rehearsal and bug fixes
 
 If time slips, prioritize a complete working workflow over additional decorative features. Mobile is a follow-on phase unless the judging rubric explicitly requires a mobile build.
+
+[Documentation index](README.md)

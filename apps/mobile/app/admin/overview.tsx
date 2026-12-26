@@ -1,3 +1,4 @@
+// Expo Router route: /admin/overview
 import { useEffect, useState } from 'react';
 import { ScrollView, StyleSheet, Text, View } from 'react-native';
 import { mobileApi } from '@/lib/api';

@@ -159,3 +159,5 @@ Every chart needs a title, time range, units, empty state, loading state, access
 7. Return inspection records a changed condition and creates a maintenance review.
 8. Administrator sees the exception in the dashboard and AI Morning Briefing.
 9. AI Copilot explains the event using authorized, anonymized operational data.
+
+[Documentation index](README.md)

@@ -1,3 +1,4 @@
+// Regression checks for visitor session handling.
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 
 beforeEach(() => {

@@ -1,3 +1,4 @@
+// Used by ChartCard.tsx, DataTable.tsx, AdminAlertsPage.tsx and other modules.
 import React from 'react';
 import { AlertTriangle, Inbox, RefreshCw } from 'lucide-react';
 import { Button } from './Button';

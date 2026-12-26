@@ -1,3 +1,4 @@
+// Web route: /lab/returns
 import { useNavigate } from 'react-router-dom';
 import { ApplicationShell } from '@/layouts/ApplicationShell';
 import { PageHeader } from '@/components/ui/PageHeader';

@@ -1,3 +1,4 @@
+# Campus analytics calculations.
 from collections import Counter
 from sqlalchemy.orm import Session
 from app.models.entities import Alert, Asset, MaintenanceTicket, VisitRequest

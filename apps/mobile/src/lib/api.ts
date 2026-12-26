@@ -1,3 +1,4 @@
+// Used by overview.tsx, requests.tsx, assets.tsx and other modules.
 import * as SecureStore from 'expo-secure-store';
 import { Platform } from 'react-native';
 import { useSyncExternalStore } from 'react';

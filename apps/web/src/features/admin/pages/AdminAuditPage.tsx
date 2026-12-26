@@ -1,3 +1,4 @@
+// Web route: /admin/audit
 import { ApplicationShell } from '@/layouts/ApplicationShell';
 import { PageHeader } from '@/components/ui/PageHeader';
 import { Card, CardContent } from '@/components/ui/Card';

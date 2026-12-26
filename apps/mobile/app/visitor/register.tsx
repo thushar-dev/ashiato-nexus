@@ -1,3 +1,4 @@
+// Expo Router route: /visitor/register
 import { useState } from 'react';
 import { ScrollView, StyleSheet, Text, TextInput, TouchableOpacity, View } from 'react-native';
 import { registerMobileVisitor, resumeMobileVisitor } from '@/lib/api';

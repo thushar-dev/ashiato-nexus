@@ -1,3 +1,4 @@
+// Web route: /admin/settings
 import { ApplicationShell } from '@/layouts/ApplicationShell';
 import { PageHeader } from '@/components/ui/PageHeader';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/Card';

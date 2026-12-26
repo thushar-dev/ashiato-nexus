@@ -1,3 +1,4 @@
+// Used by CommandPalette.tsx, localesAndRoutes.test.ts, ApplicationShell.tsx.
 import type { NavGroup, UserRole } from '@/types/gatesync';
 
 export const ROLE_NAVIGATION: Record<UserRole, NavGroup[]> = {

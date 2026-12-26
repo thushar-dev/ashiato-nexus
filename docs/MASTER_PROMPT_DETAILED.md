@@ -692,3 +692,5 @@ Then implement Phase 1 in small, reviewable increments. Stop at the Phase 1 exit
 - Next recommended task.
 
 **Do not proceed to the next phase until the current phase meets its exit gate or the user explicitly changes priorities.**
+
+[Documentation index](README.md)

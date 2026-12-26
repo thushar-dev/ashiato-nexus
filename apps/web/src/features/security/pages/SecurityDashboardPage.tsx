@@ -1,3 +1,4 @@
+// Web route: /security
 import { Link } from 'react-router-dom';
 import { AlertTriangle, ArrowRight, ScanLine, ShieldCheck, Users } from 'lucide-react';
 import { ApplicationShell } from '@/layouts/ApplicationShell';

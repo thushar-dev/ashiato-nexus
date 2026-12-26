@@ -1,3 +1,4 @@
+// Regression checks for display policy rules.
 import { describe, expect, it } from 'vitest';
 import {
   formatEventTypeLabel,

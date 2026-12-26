@@ -1,3 +1,4 @@
+// Web route: /lab
 import { Link } from 'react-router-dom';
 import { ArrowDownLeft, ArrowUpRight, Package, Wrench } from 'lucide-react';
 import { ApplicationShell } from '@/layouts/ApplicationShell';

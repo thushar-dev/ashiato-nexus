@@ -1,3 +1,4 @@
+// Used by App.tsx.
 import { Navigate, Route, Routes } from 'react-router-dom';
 
 import { LandingPage } from '@/features/public/LandingPage';

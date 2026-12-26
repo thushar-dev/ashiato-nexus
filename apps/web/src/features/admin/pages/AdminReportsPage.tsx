@@ -1,3 +1,4 @@
+// Web route: /admin/reports
 import { useState } from 'react';
 import { Download, FileBarChart } from 'lucide-react';
 import { ApplicationShell } from '@/layouts/ApplicationShell';

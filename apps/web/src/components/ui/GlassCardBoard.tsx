@@ -1,3 +1,4 @@
+// Used by AdminOverviewPage.tsx, HostDashboardPage.tsx, LabOverviewPage.tsx and other modules.
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { RotateCcw } from 'lucide-react';
 import { cn } from '@/lib/utils';

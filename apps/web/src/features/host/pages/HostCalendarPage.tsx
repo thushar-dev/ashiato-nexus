@@ -1,3 +1,4 @@
+// Web route: /host/calendar
 import React, { useState } from 'react';
 import { Calendar as CalendarIcon, Check, Edit3, Plus, X } from 'lucide-react';
 import { ApplicationShell } from '@/layouts/ApplicationShell';

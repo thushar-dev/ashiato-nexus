@@ -1,3 +1,4 @@
+// Used by CameraQrScanner.tsx, States.tsx, AdminAttendancePage.tsx and other modules.
 import React from 'react';
 import { cn } from '@/lib/utils';
 

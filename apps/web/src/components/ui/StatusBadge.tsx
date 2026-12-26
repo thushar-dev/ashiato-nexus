@@ -1,3 +1,4 @@
+// Used by AdminAlertsPage.tsx, AdminAssetsPage.tsx, AdminAttendancePage.tsx and other modules.
 import {
   AlertCircle,
   CheckCircle2,

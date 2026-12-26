@@ -1,3 +1,4 @@
+// Web route: /visitor/history
 import { getVisitorSession, setVisitorSession } from '@/lib/visitorSession';
 import { useNavigate } from 'react-router-dom';
 import { ApplicationShell } from '@/layouts/ApplicationShell';

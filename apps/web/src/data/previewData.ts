@@ -1,3 +1,4 @@
+// Used by PageHeader.tsx, fallbackStore.ts.
 import type { PreviewAlert, PreviewAsset, PreviewVisit } from '@/types/gatesync';
 
 export const PREVIEW_DATA_LABEL =

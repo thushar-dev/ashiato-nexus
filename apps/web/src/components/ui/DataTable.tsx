@@ -1,3 +1,4 @@
+// Used by AdminAlertsPage.tsx, AdminAssetsPage.tsx, AdminUsersPage.tsx and other modules.
 import React from 'react';
 import { EmptyState, Skeleton } from './States';
 import { cn } from '@/lib/utils';

@@ -110,3 +110,5 @@ AI is advisory, not the source of truth.
 - `POST /api/v1/ai/copilot`
 
 All endpoints need schemas, validation, authorization, consistent error responses and tests.
+
+[Documentation index](README.md)

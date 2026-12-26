@@ -1,3 +1,4 @@
+// Web API client used by useGatesyncApi.
 import { handleFallbackRequest } from '@/lib/fallbackStore';
 import type { UserRole } from '@/types/gatesync';
 import { getVisitorSession, identityLog } from '@/lib/visitorSession';

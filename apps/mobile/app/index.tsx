@@ -1,3 +1,4 @@
+// Expo Router route: /
 import { Link } from 'expo-router';
 import { ScrollView, StyleSheet, Text, TouchableOpacity, View } from 'react-native';
 import { TOKENS } from '@/theme/tokens';

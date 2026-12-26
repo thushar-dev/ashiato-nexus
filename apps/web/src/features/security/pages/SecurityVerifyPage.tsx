@@ -1,3 +1,4 @@
+// Web route: /security/verify/:token
 import { useEffect, useState } from 'react';
 import { Link, useParams, useSearchParams } from 'react-router-dom';
 import { CheckCircle2, ShieldAlert, XCircle } from 'lucide-react';

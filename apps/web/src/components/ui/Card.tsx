@@ -1,3 +1,4 @@
+// Used by ChartCard.tsx, AdminAttendancePage.tsx, AdminAuditPage.tsx and other modules.
 import React from 'react';
 import { cn } from '@/lib/utils';
 

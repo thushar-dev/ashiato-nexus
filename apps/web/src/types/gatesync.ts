@@ -1,3 +1,4 @@
+// Used by StatusBadge.tsx, AuthContext.tsx, navigation.ts and other modules.
 export type UserRole = 'visitor' | 'host' | 'security' | 'lab' | 'admin';
 
 export interface DemoUser {

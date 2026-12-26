@@ -1,3 +1,4 @@
+// Used by App.tsx, AdminSettingsPage.tsx, VisitorSettingsPage.tsx and other modules.
 /* eslint-disable react-refresh/only-export-components */
 import React, { createContext, useContext, useEffect, useState } from 'react';
 

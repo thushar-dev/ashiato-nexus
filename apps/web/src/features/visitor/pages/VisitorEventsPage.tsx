@@ -1,3 +1,4 @@
+// Web route: /visitor/events
 import { getVisitorSession, setVisitorSession, useVisitorSession } from '@/lib/visitorSession';
 import { Link } from 'react-router-dom';
 import React, { useState } from 'react';

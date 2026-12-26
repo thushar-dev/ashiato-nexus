@@ -1,3 +1,4 @@
+// Web route: /visitor
 import { useVisitorSession } from '@/lib/visitorSession';
 import { Link } from 'react-router-dom';
 import { ArrowRight, CheckCircle2, Circle, ClipboardCheck, Clock, QrCode, Route, UserPlus, XCircle } from 'lucide-react';

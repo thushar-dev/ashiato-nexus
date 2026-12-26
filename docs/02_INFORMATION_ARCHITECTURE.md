@@ -82,3 +82,5 @@ Use React Router (or an equivalent router) to create independently addressable p
 - Keep global search, notifications and profile controls in the shared application shell.
 - Preserve direct deep links and browser back/forward behavior.
 - Add useful empty, loading, error and permission-denied states to every data page.
+
+[Documentation index](README.md)

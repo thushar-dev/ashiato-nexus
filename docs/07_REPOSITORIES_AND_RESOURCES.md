@@ -71,3 +71,5 @@ Use MCP servers only where they add a concrete capability:
 - Database MCP: use only against a local development database with test data.
 
 Never give an MCP server production credentials or broad write access unless required. Review tool permissions and commands before enabling.
+
+[Documentation index](README.md)

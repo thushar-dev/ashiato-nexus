@@ -1,3 +1,4 @@
+// Web route: /admin/briefing
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { Clock, RefreshCw, Sparkles } from 'lucide-react';

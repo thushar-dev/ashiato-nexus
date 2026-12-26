@@ -1,3 +1,4 @@
+// Used by AdminAlertsPage.tsx, AdminApprovalsPage.tsx, AdminAssetsPage.tsx and other modules.
 import React from 'react';
 import { Info } from 'lucide-react';
 import { PREVIEW_DATA_LABEL } from '@/data/previewData';

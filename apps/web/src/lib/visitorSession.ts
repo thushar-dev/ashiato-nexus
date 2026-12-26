@@ -1,3 +1,4 @@
+// Used by AuthContext.tsx, LoginPage.tsx, VisitorChecklistPage.tsx and other modules.
 import { useSyncExternalStore } from 'react';
 import type { DemoUser } from '@/types/gatesync';
 

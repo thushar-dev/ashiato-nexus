@@ -1,3 +1,4 @@
+// Used by SecurityScanPage.tsx.
 import { useCallback, useEffect, useRef, useState } from 'react';
 import jsQR from 'jsqr';
 import { Camera, CameraOff, RefreshCw } from 'lucide-react';

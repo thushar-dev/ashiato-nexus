@@ -1,3 +1,4 @@
+// Used by App.tsx, AdminUsersPage.tsx, LandingPage.tsx and other modules.
 /* eslint-disable react-refresh/only-export-components */
 import { useQueryClient } from '@tanstack/react-query';
 import { useVisitorSession, visitorUser, setVisitorSession } from '@/lib/visitorSession';

@@ -1,3 +1,4 @@
+// Web route: /admin/policies
 import { useState } from 'react';
 import { SlidersHorizontal } from 'lucide-react';
 import { ApplicationShell } from '@/layouts/ApplicationShell';

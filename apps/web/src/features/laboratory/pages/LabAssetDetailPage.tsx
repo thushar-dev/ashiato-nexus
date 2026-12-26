@@ -1,3 +1,4 @@
+// Web route: /lab/equipment/:assetId
 import { Link, useParams } from 'react-router-dom';
 import { QRCodeSVG } from 'qrcode.react';
 import { ClipboardCheck, QrCode } from 'lucide-react';

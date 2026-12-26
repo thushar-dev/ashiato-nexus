@@ -1,3 +1,4 @@
+// Web route: /admin/campus
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowUpRight, RotateCcw, ZoomIn, ZoomOut } from 'lucide-react';

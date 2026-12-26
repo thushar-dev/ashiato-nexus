@@ -1,3 +1,4 @@
+// Web route: /host
 import { Link } from 'react-router-dom';
 import { Calendar, CheckCircle2, Clock, Inbox, Plus, Users } from 'lucide-react';
 import { ApplicationShell } from '@/layouts/ApplicationShell';

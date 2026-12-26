@@ -1,3 +1,4 @@
+// Used by AdminApprovalsPage.tsx, AdminAssetsPage.tsx, AdminLabsPage.tsx and other modules.
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowUpRight } from 'lucide-react';

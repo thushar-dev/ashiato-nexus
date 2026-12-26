@@ -1,3 +1,4 @@
+// Used by AdminApprovalsPage.tsx, AdminLabsPage.tsx, AdminOverviewPage.tsx and other modules.
 import React from 'react';
 import { cn } from '@/lib/utils';
 

@@ -1,3 +1,4 @@
+// Configure the web build and the @ alias for src.
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 import tailwindcss from '@tailwindcss/vite';

@@ -36,3 +36,5 @@ To restore the database to its clean initial seeded state before presenting:
 9. **AI Morning Briefing & Compliance Copilot (`/admin/briefing` & `/admin/copilot`):**
    - Show the Morning Briefing with verified backend facts + advisory recommendations.
    - Ask the Copilot *"Which laboratory assets are overdue or in maintenance?"* (cites live DB records) and optionally test the prompt-injection guardrail.
+
+[Documentation index](README.md)

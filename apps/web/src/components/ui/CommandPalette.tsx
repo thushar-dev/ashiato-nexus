@@ -1,3 +1,4 @@
+// Used by ApplicationShell.tsx.
 import { useEffect, useMemo, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { AnimatePresence, motion } from 'motion/react';

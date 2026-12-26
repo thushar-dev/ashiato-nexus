@@ -1,3 +1,4 @@
+// Regression checks for locale and route data.
 import { describe, expect, it } from 'vitest';
 import { TRANSLATIONS } from '@/contexts/LocaleContext';
 import { ALL_COMMAND_ROUTES, ROLE_NAVIGATION } from '@/data/navigation';

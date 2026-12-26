@@ -1,3 +1,4 @@
+// Used by ApplicationShell.tsx, PublicLayout.tsx.
 import { BRAND } from '@/config/brand';
 import { cn } from '@/lib/utils';
 

@@ -1,3 +1,4 @@
+// Web route: /help
 import { Link } from 'react-router-dom';
 import { Accessibility, Keyboard, Languages, QrCode } from 'lucide-react';
 import { PublicLayout } from '@/layouts/PublicLayout';

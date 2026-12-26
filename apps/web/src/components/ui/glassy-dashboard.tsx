@@ -1,3 +1,4 @@
+// ASHIATO web — glassy dashboard.
 "use client";
 
 import { useId, useState, type CSSProperties, type ReactNode, useEffect, useRef, type MouseEvent } from "react";

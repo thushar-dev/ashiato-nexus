@@ -1,3 +1,4 @@
+// Web route: /visitor/checklist/:id?
 import { useVisitorSession } from '@/lib/visitorSession';
 import { useState } from 'react';
 import { useParams } from 'react-router-dom';

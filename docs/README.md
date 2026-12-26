@@ -57,3 +57,5 @@ aegis-one/
   .env.example
   README.md
 ```
+
+[Project overview](../README.md)

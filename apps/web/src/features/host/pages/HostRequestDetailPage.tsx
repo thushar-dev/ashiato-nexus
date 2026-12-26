@@ -1,3 +1,4 @@
+// Web route: /host/requests/:id
 import { useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
 import { Check, QrCode, X } from 'lucide-react';

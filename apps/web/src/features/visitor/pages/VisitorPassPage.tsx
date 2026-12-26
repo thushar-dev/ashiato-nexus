@@ -1,3 +1,4 @@
+// Web route: /visitor/pass/:id?
 import { useVisitorSession } from '@/lib/visitorSession';
 import { Link, useParams } from 'react-router-dom';
 import { QRCodeSVG } from 'qrcode.react';

@@ -1,3 +1,4 @@
+// Used by api.ts.
 import { PREVIEW_ALERTS, PREVIEW_ASSETS, PREVIEW_VISITS } from '@/data/previewData';
 import type { ApiAsset, ApiNextStep, ApiPassVerifyResult, ApiVisit, ApiVisitDetail } from '@/lib/api';
 import type { UserRole } from '@/types/gatesync';

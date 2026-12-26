@@ -1,3 +1,4 @@
+// Web route: /security/scan
 import React, { useEffect, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { CheckCircle2, MapPin, QrCode, Search, ShieldCheck, XCircle } from 'lucide-react';

@@ -1,3 +1,4 @@
+# FreeLLMAPI integration.
 """Server-side FreeLLMAPI adapter (OpenAI-compatible) with timeout, retry, and fallback."""
 
 from __future__ import annotations

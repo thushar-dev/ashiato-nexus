@@ -1,3 +1,4 @@
+// Web route: /security/active-visitors
 import { ApplicationShell } from '@/layouts/ApplicationShell';
 import { PageHeader } from '@/components/ui/PageHeader';
 import { DataTable, type Column } from '@/components/ui/DataTable';

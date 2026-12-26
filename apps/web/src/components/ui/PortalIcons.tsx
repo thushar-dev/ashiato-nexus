@@ -1,3 +1,4 @@
+// Used by ApplicationShell.tsx.
 import {
   Activity,
   AlertTriangle,

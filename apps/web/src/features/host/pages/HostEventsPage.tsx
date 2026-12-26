@@ -1,3 +1,4 @@
+// Web route: /host/events
 import React, { useState } from 'react';
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import { Calendar, Check, MapPin, Plus, Users, X } from 'lucide-react';

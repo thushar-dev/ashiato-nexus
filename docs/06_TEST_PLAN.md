@@ -71,3 +71,5 @@ Backend:
 - No network-dependent feature blocks the main demo.
 - AI responses have a deterministic mock fallback for judging.
 - Rehearse the full demo at least three times.
+
+[Documentation index](README.md)

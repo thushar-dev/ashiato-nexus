@@ -1,3 +1,4 @@
+// Web route: /visitor/register
 import React, { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { Languages, Mic, Send } from 'lucide-react';

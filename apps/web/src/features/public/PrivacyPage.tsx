@@ -1,3 +1,4 @@
+// Web route: /privacy
 import { ShieldCheck } from 'lucide-react';
 import { PublicLayout } from '@/layouts/PublicLayout';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/Card';

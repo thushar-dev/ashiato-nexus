@@ -1,3 +1,4 @@
+// Used by BrandMark.tsx, LandingPage.tsx, ApplicationShell.tsx and other modules.
 export const BRAND = {
   name: 'ASHIATO',
   tagline: 'Every step, accounted for.',

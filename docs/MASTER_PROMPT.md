@@ -127,3 +127,5 @@ A phase is complete only when:
 - Documentation matches the actual implementation.
 
 Begin by inspecting the repository and reporting your plan. Do not generate the entire project in a single response.
+
+[Documentation index](README.md)

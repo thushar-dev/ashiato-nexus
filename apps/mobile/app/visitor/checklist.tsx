@@ -1,3 +1,4 @@
+// Expo Router route: /visitor/checklist
 import { useState, useEffect } from 'react';
 import { ScrollView, StyleSheet, Text, TouchableOpacity, View } from 'react-native';
 import { mobileApi, useActiveVisitId, restoreMobileSession } from '@/lib/api';

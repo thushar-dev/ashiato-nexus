@@ -1,3 +1,4 @@
+// Used by main.tsx.
 import { BrowserRouter } from 'react-router-dom';
 import { MotionConfig } from 'motion/react';
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query';

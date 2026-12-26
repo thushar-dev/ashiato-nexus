@@ -1,3 +1,4 @@
+// Web route: /unauthorized
 import { Link } from 'react-router-dom';
 import { ShieldAlert } from 'lucide-react';
 import { PublicLayout } from '@/layouts/PublicLayout';

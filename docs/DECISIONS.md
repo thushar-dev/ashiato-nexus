@@ -14,3 +14,5 @@
 ## ADR-005: ASHIATO Customer-Facing Rebrand
 - **Decision:** Customer-facing UI, branding, metadata, favicon, and documentation use **ASHIATO** (*"Every step, accounted for."*).
 - **Compatibility:** Database filenames (`gatesync.db`), API route paths, persisted `localStorage` keys, and opaque QR token prefixes (`GS-OPQ-...`, `GS-AST-...`) remain preserved for backward compatibility.
+
+[Documentation index](README.md)
