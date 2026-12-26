@@ -9,6 +9,8 @@
 
 ## Quick Start
 
+Run each command block from the repository root in a separate PowerShell window. Install the web dependencies in the Web App step before running the quality checks.
+
 ### Web App
 ```powershell
 cd apps/web
