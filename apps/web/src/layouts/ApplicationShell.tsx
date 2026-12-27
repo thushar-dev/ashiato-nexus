@@ -1,4 +1,4 @@
-// Used by AdminAlertsPage.tsx, AdminApprovalsPage.tsx, AdminAssetsPage.tsx and other modules.
+// Wrap portal pages with shared navigation and commands.
 import React, { useEffect, useMemo, useState } from 'react';
 import { Link, NavLink, useLocation, useNavigate } from 'react-router-dom';
 import { AnimatePresence, motion } from 'motion/react';

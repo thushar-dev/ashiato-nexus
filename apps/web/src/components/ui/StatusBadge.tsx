@@ -1,4 +1,4 @@
-// Used by AdminAlertsPage.tsx, AdminAssetsPage.tsx, AdminAttendancePage.tsx and other modules.
+// Map status tones to badge styles independently of the displayed label.
 import {
   AlertCircle,
   CheckCircle2,

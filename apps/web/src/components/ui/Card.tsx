@@ -1,4 +1,4 @@
-// Used by ChartCard.tsx, AdminAttendancePage.tsx, AdminAuditPage.tsx and other modules.
+// Compose static or interactive cards from header, title, description and content slots.
 import React from 'react';
 import { cn } from '@/lib/utils';
 

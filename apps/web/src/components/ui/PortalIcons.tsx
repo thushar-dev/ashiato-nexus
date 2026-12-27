@@ -1,4 +1,4 @@
-// Used by ApplicationShell.tsx.
+// Resolve portal navigation icons in one place.
 import {
   Activity,
   AlertTriangle,

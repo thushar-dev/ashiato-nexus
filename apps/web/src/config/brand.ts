@@ -1,4 +1,4 @@
-// Used by BrandMark.tsx, LandingPage.tsx, ApplicationShell.tsx and other modules.
+// Shared product identity for the web interface.
 export const BRAND = {
   name: 'ASHIATO',
   tagline: 'Every step, accounted for.',

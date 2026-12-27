@@ -1,4 +1,4 @@
-// Used by BrandMark.tsx, Button.tsx, Card.tsx and other modules.
+// Resolve conditional classes before merging conflicting Tailwind utilities.
 import { clsx, type ClassValue } from 'clsx';
 import { twMerge } from 'tailwind-merge';
 

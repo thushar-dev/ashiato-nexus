@@ -1,4 +1,4 @@
-// Used by SecurityScanPage.tsx.
+// Decode QR codes from camera frames with jsQR.
 import { useCallback, useEffect, useRef, useState } from 'react';
 import jsQR from 'jsqr';
 import { Camera, CameraOff, RefreshCw } from 'lucide-react';

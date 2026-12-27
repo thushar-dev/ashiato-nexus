@@ -1,4 +1,4 @@
-// Used by AdminAlertsPage.tsx, AdminApprovalsPage.tsx, AdminAssetsPage.tsx and other modules.
+// Expose API queries and mutations as React hooks.
 import { useEffect } from 'react';
 import { API_BASE_URL } from '@/lib/api';
 import { getVisitorSession, setVisitorSession, identityLog, type VisitorSession } from '@/lib/visitorSession';

@@ -1,4 +1,4 @@
-// Used by LandingPage.tsx, ApplicationShell.tsx.
+// Shared easing, timing and spring settings for page transitions and navigation.
 export const MOTION_EASE = [0.22, 1, 0.36, 1] as const;
 
 export const MOTION_DURATIONS = {

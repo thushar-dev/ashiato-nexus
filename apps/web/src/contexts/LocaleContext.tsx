@@ -1,4 +1,4 @@
-// Used by App.tsx, localesAndRoutes.test.ts, VisitorHomePage.tsx and other modules.
+// Provide the active locale and translated interface strings.
 import React, { createContext, useContext, useEffect, useState } from 'react';
 
 export type Locale = 'en' | 'kn' | 'hi';

@@ -1,4 +1,4 @@
-// Used by App.tsx.
+// Map public and role-specific paths to page components.
 import { Navigate, Route, Routes } from 'react-router-dom';
 
 import { LandingPage } from '@/features/public/LandingPage';

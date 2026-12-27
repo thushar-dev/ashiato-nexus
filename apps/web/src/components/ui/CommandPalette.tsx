@@ -1,4 +1,4 @@
-// Used by ApplicationShell.tsx.
+// Search portal routes and navigate to a selected result.
 import { useEffect, useMemo, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { AnimatePresence, motion } from 'motion/react';

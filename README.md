@@ -3,8 +3,9 @@
 **Every step, accounted for.** — Campus Operations, Visitor, Asset & Lab Compliance Platform (HYPERION 2026 — PS 1.2)
 
 ## Repository Structure
-- `apps/web/` — React + TypeScript + Vite + Tailwind CSS + Motion web application (5 role portals, 49 routes)
-- `backend/` — FastAPI backend service (`/health` in Phase 0; full API & DB in Phase 2+)
+- `apps/web/` — React + TypeScript + Vite + Tailwind CSS + Motion web application (5 role portals)
+- [Mobile app](apps/mobile/README.md) — Expo and React Native setup for Android and iOS
+- `backend/` — FastAPI service with a [local health check](http://localhost:8000/health)
 - `docs/` — Product specifications, architecture, design system, and decisions
 
 ## Quick Start
@@ -23,6 +24,7 @@ npm run dev
 cd apps/web
 npm run lint
 npm run typecheck
+npm test
 npm run build
 ```
 

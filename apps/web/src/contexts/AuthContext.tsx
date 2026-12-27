@@ -1,4 +1,4 @@
-// Used by App.tsx, AdminUsersPage.tsx, LandingPage.tsx and other modules.
+// Expose the current authentication state and role home routes.
 /* eslint-disable react-refresh/only-export-components */
 import { useQueryClient } from '@tanstack/react-query';
 import { useVisitorSession, visitorUser, setVisitorSession } from '@/lib/visitorSession';

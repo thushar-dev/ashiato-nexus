@@ -1,4 +1,4 @@
-// Used by AdminApprovalsPage.tsx, AdminLabsPage.tsx, AdminOverviewPage.tsx and other modules.
+// Display one metric with an optional hint, icon and accent color.
 import React from 'react';
 import { cn } from '@/lib/utils';
 

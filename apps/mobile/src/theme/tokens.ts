@@ -1,4 +1,4 @@
-// Used by _layout.tsx, overview.tsx, requests.tsx and other modules.
+// Shared palette for Expo screens and the root layout.
 export const TOKENS = {
   ink: '#172B3A',
   slate: '#314B5A',

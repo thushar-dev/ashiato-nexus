@@ -1,4 +1,4 @@
-// Used by AdminApprovalsPage.tsx, AdminAssetsPage.tsx, AdminLabsPage.tsx and other modules.
+// Pair charts with units, date range, data source and an accessible summary.
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowUpRight } from 'lucide-react';

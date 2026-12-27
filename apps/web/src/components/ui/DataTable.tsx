@@ -1,4 +1,4 @@
-// Used by AdminAlertsPage.tsx, AdminAssetsPage.tsx, AdminUsersPage.tsx and other modules.
+// Define each column with a header and a typed row renderer.
 import React from 'react';
 import { EmptyState, Skeleton } from './States';
 import { cn } from '@/lib/utils';

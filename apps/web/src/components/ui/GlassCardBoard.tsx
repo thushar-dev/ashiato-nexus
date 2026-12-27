@@ -1,4 +1,4 @@
-// Used by AdminOverviewPage.tsx, HostDashboardPage.tsx, LabOverviewPage.tsx and other modules.
+// Group dashboard cards by board ID and identify individual cards by item ID.
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { RotateCcw } from 'lucide-react';
 import { cn } from '@/lib/utils';

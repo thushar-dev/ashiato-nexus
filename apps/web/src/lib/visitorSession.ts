@@ -1,4 +1,4 @@
-// Used by AuthContext.tsx, LoginPage.tsx, VisitorChecklistPage.tsx and other modules.
+// Keep visitor identity and session state available to React subscribers.
 import { useSyncExternalStore } from 'react';
 import type { DemoUser } from '@/types/gatesync';
 

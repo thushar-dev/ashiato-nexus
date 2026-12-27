@@ -1,4 +1,4 @@
-// Used by ApplicationShell.tsx, PublicLayout.tsx.
+// Render the shared brand mark for public and signed-in layouts.
 import { BRAND } from '@/config/brand';
 import { cn } from '@/lib/utils';
 

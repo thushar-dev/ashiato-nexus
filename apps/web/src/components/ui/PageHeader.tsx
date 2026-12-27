@@ -1,4 +1,4 @@
-// Used by AdminAlertsPage.tsx, AdminApprovalsPage.tsx, AdminAssetsPage.tsx and other modules.
+// Group page actions, badges and the optional preview banner with the title.
 import React from 'react';
 import { Info } from 'lucide-react';
 import { PREVIEW_DATA_LABEL } from '@/data/previewData';

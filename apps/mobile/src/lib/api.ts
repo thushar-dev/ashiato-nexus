@@ -1,4 +1,4 @@
-// Used by overview.tsx, requests.tsx, assets.tsx and other modules.
+// Restore mobile sessions and send requests to the configured API base URL.
 import * as SecureStore from 'expo-secure-store';
 import { Platform } from 'react-native';
 import { useSyncExternalStore } from 'react';

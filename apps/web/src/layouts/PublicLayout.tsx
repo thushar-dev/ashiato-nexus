@@ -1,4 +1,4 @@
-// Used by HelpPage.tsx, LandingPage.tsx, LoginPage.tsx and other modules.
+// Provide branding and theme controls for public pages.
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { Moon, Sun } from 'lucide-react';

@@ -1,4 +1,4 @@
-// Used by CameraQrScanner.tsx, States.tsx, AdminAttendancePage.tsx and other modules.
+// Combine button variants and sizes with caller-provided classes.
 import React from 'react';
 import { cn } from '@/lib/utils';
 

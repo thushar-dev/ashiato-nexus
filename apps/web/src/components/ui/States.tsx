@@ -1,4 +1,4 @@
-// Used by ChartCard.tsx, DataTable.tsx, AdminAlertsPage.tsx and other modules.
+// Shared empty, error and loading states for portal views.
 import React from 'react';
 import { AlertTriangle, Inbox, RefreshCw } from 'lucide-react';
 import { Button } from './Button';

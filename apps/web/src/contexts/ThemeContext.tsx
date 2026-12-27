@@ -1,4 +1,4 @@
-// Used by App.tsx, AdminSettingsPage.tsx, VisitorSettingsPage.tsx and other modules.
+// Share theme selection across public and signed-in screens.
 /* eslint-disable react-refresh/only-export-components */
 import React, { createContext, useContext, useEffect, useState } from 'react';
 

@@ -1,4 +1,4 @@
-// Used by CommandPalette.tsx, localesAndRoutes.test.ts, ApplicationShell.tsx.
+// Define role navigation and the routes available to the command palette.
 import type { NavGroup, UserRole } from '@/types/gatesync';
 
 export const ROLE_NAVIGATION: Record<UserRole, NavGroup[]> = {

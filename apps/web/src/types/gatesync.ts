@@ -1,4 +1,4 @@
-// Used by StatusBadge.tsx, AuthContext.tsx, navigation.ts and other modules.
+// Shared types for roles, navigation, status tones and preview records.
 export type UserRole = 'visitor' | 'host' | 'security' | 'lab' | 'admin';
 
 export interface DemoUser {

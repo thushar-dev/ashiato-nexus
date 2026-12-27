@@ -1,4 +1,4 @@
-// Used by VisitorJourneyPage.tsx, ApplicationShell.tsx, displayPolicy.test.ts.
+// Keep internal identifiers out of user-facing names and labels.
 /**
  * Global Display Policy for AEGIS ONE / ASHIATO.
  *
