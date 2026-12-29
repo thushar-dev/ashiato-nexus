@@ -1,5 +1,5 @@
 // Regression checks for visitor session handling.
-import { beforeEach, describe, expect, it, vi } from 'vitest';
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 
 beforeEach(() => {
   vi.resetModules();
@@ -10,6 +10,11 @@ beforeEach(() => {
     removeItem: (key: string) => values.delete(key),
   });
 });
+
+afterEach(() => {
+  vi.unstubAllGlobals();
+});
+
 const person = (id: string) => ({ access_token: `test-${id}`, resume_code: 'test-code', user: { id, name: id, email: '', role: 'visitor', role_label: 'Visitor', department: '', badge_code: id } });
 
 describe('visitor requests fail closed and cannot restore stale identity', () => {

@@ -12,6 +12,7 @@ describe('GATESYNC localization & route integrity', () => {
 
   it('registers all 48+ unique routes in the command palette and role nav', () => {
     const paths = ALL_COMMAND_ROUTES.map((r) => r.path);
+    for (const path of paths) expect(path).toMatch(/^\//);
     expect(new Set(paths).size).toBe(paths.length);
     expect(paths.length).toBeGreaterThanOrEqual(48);
     expect(ROLE_NAVIGATION.visitor.length).toBeGreaterThan(0);

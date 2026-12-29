@@ -22,6 +22,9 @@ describe('displayPolicy', () => {
   it('sanitizes null, undefined, and internal IDs', () => {
     expect(sanitizeDisplayText('usr-vis-1234', 'Visitor')).toBe('Visitor');
     expect(sanitizeDisplayText('undefined', 'Visitor')).toBe('Visitor');
+    expect(sanitizeDisplayText(undefined, 'Visitor')).toBe('Visitor');
+    expect(sanitizeDisplayText('  null  ', 'Visitor')).toBe('Visitor');
+    expect(sanitizeDisplayText('   ', 'Visitor')).toBe('Visitor');
     expect(sanitizeDisplayText(null, 'Visitor')).toBe('Visitor');
     expect(sanitizeDisplayText('  Raju  ', 'Visitor')).toBe('Raju');
   });

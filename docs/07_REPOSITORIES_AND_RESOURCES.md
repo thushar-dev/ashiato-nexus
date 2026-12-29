@@ -72,4 +72,4 @@ Use MCP servers only where they add a concrete capability:
 
 Never give an MCP server production credentials or broad write access unless required. Review tool permissions and commands before enabling.
 
-[Documentation index](README.md)
+[Previous](06_TEST_PLAN.md) · [Documentation index](README.md)

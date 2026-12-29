@@ -89,4 +89,4 @@ For a 24-hour hackathon:
 
 If time slips, prioritize a complete working workflow over additional decorative features. Mobile is a follow-on phase unless the judging rubric explicitly requires a mobile build.
 
-[Documentation index](README.md)
+[Previous](04_TECH_ARCHITECTURE.md) · [Documentation index](README.md) · [Next](06_TEST_PLAN.md)

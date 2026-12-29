@@ -160,4 +160,4 @@ Every chart needs a title, time range, units, empty state, loading state, access
 8. Administrator sees the exception in the dashboard and AI Morning Briefing.
 9. AI Copilot explains the event using authorized, anonymized operational data.
 
-[Documentation index](README.md)
+[Documentation index](README.md) · [Next](02_INFORMATION_ARCHITECTURE.md)

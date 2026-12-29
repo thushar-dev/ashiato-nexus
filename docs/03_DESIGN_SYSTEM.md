@@ -67,4 +67,4 @@ Honor `prefers-reduced-motion`. Avoid parallax, constant floating elements, curs
 ## Component inventory
 ApplicationShell, Sidebar, Topbar, Breadcrumbs, RoleSwitcher (demo only), PageHeader, KPIStat, DataTable, FilterBar, SearchInput, StatusBadge, EmptyState, ErrorState, Skeleton, ConfirmDialog, Toast, Drawer, Modal, FormField, DateRangePicker, ChartCard, Timeline, QRPass, QRScanner, AssetConditionPanel, Checklist, BriefingCard, CopilotPanel, CampusMap.
 
-[Documentation index](README.md)
+[Previous](02_INFORMATION_ARCHITECTURE.md) · [Documentation index](README.md) · [Next](04_TECH_ARCHITECTURE.md)

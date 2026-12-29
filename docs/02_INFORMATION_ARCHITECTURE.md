@@ -83,4 +83,4 @@ Use React Router (or an equivalent router) to create independently addressable p
 - Preserve direct deep links and browser back/forward behavior.
 - Add useful empty, loading, error and permission-denied states to every data page.
 
-[Documentation index](README.md)
+[Previous](01_PRODUCT_SPEC.md) · [Documentation index](README.md) · [Next](03_DESIGN_SYSTEM.md)

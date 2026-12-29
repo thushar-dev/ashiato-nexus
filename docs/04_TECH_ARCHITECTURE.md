@@ -111,4 +111,4 @@ AI is advisory, not the source of truth.
 
 All endpoints need schemas, validation, authorization, consistent error responses and tests.
 
-[Documentation index](README.md)
+[Previous](03_DESIGN_SYSTEM.md) · [Documentation index](README.md) · [Next](05_IMPLEMENTATION_PHASES.md)

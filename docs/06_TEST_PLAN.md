@@ -72,4 +72,4 @@ Backend:
 - AI responses have a deterministic mock fallback for judging.
 - Rehearse the full demo at least three times.
 
-[Documentation index](README.md)
+[Previous](05_IMPLEMENTATION_PHASES.md) · [Documentation index](README.md) · [Next](07_REPOSITORIES_AND_RESOURCES.md)
