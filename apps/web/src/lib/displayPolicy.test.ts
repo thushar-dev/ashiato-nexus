@@ -4,6 +4,7 @@ import {
   formatEventTypeLabel,
   getDisplayPortalLabel,
   getDisplayUserName,
+  getUserInitials,
   isInternalIdentifier,
   sanitizeDisplayText,
 } from './displayPolicy';
@@ -35,6 +36,18 @@ describe('displayPolicy', () => {
     expect(getDisplayUserName(null)).toBe('Visitor');
     expect(getDisplayPortalLabel('Visitor')).toBe('Visitor Portal');
     expect(getDisplayPortalLabel('Host / Faculty')).toBe('Host / Faculty Portal');
+  });
+
+  it('uses first and last initials without exposing internal identifiers', () => {
+    expect(getUserInitials('  anita   devi  rao  ')).toBe('AR');
+    expect(getUserInitials('anita')).toBe('AN');
+    expect(getUserInitials('usr-vis-1234')).toBe('V');
+    expect(getUserInitials(null)).toBe('V');
+  });
+
+  it('preserves existing portal labels and replaces missing roles', () => {
+    expect(getDisplayPortalLabel('  Host Portal  ')).toBe('Host Portal');
+    expect(getDisplayPortalLabel(undefined)).toBe('Visitor Portal');
   });
 
   it('formats event type enums into readable labels', () => {

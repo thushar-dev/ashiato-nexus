@@ -10,6 +10,13 @@ describe('GATESYNC localization & route integrity', () => {
     expect(Object.keys(TRANSLATIONS.hi).sort()).toEqual(enKeys);
   });
 
+  it('provides a searchable title and portal for every command', () => {
+    for (const { path, title, portal } of ALL_COMMAND_ROUTES) {
+      expect(title.trim(), path).not.toBe('');
+      expect(portal.trim(), path).not.toBe('');
+    }
+  });
+
   it('registers all 48+ unique routes in the command palette and role nav', () => {
     const paths = ALL_COMMAND_ROUTES.map((r) => r.path);
     for (const path of paths) expect(path).toMatch(/^\//);
