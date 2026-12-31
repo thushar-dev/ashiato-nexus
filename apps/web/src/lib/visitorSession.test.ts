@@ -29,6 +29,16 @@ describe('visitor requests fail closed and cannot restore stale identity', () =>
     store.setVisitorSession(null);
     expect(sessionStorage.getItem('ashiato-visitor-session-v2')).toBeNull();
   });
+  it.each([
+    ['malformed JSON', '{'],
+    ['missing user ID', JSON.stringify(person(''))],
+    ['missing token', JSON.stringify({ user: person('guest').user })],
+  ])('ignores stored sessions with %s', async (_, stored) => {
+    sessionStorage.setItem('ashiato-visitor-session-v2', stored);
+    const store = await import('./visitorSession');
+    expect(store.getVisitorSession()).toBeNull();
+  });
+
   it('restores the exact persisted account on reload', async () => {
     const store = await import('./visitorSession');
     store.setVisitorSession({ ...person('rahul'), visitId: 'visit-rahul', registrationId: 'reg-rahul' });
