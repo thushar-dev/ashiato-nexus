@@ -9,6 +9,15 @@ npm install
 npx expo start
 ```
 
-Set `EXPO_PUBLIC_API_BASE_URL` (e.g. `http://<your-lan-ip>:8000`) when testing on a physical Android/iOS device.
+## Connect a physical device
+
+The default API address is `http://localhost:8000`. On a phone, localhost points to the phone itself. Use a backend address reachable from the phone and check its `/health` endpoint in the phone browser first.
+
+From `apps/mobile`, replace the placeholder with the backend origin and start Expo in the same PowerShell window. The client appends `/api/v1` to the origin.
+
+```powershell
+$env:EXPO_PUBLIC_API_BASE_URL = "http://<backend-host>:8000"
+npx expo start
+```
 
 [Project overview](../../README.md)

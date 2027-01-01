@@ -36,4 +36,10 @@ py -m venv .venv
 .\.venv\Scripts\python -m uvicorn app.main:app --reload --port 8000
 ```
 
+With the backend running, check it from a second PowerShell window. The command should print `ok`.
+
+```powershell
+(Invoke-RestMethod http://localhost:8000/health).status
+```
+
 [Documentation](docs/README.md)

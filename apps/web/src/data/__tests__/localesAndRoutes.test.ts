@@ -10,6 +10,14 @@ describe('GATESYNC localization & route integrity', () => {
     expect(Object.keys(TRANSLATIONS.hi).sort()).toEqual(enKeys);
   });
 
+  it('requires nonblank translations for each locale', () => {
+    for (const [locale, strings] of Object.entries(TRANSLATIONS)) {
+      for (const [key, value] of Object.entries(strings)) {
+        expect(value.trim(), locale + '.' + key).not.toBe('');
+      }
+    }
+  });
+
   it('provides a searchable title and portal for every command', () => {
     for (const { path, title, portal } of ALL_COMMAND_ROUTES) {
       expect(title.trim(), path).not.toBe('');
