@@ -25,15 +25,25 @@ describe('GATESYNC localization & route integrity', () => {
     }
   });
 
-  it('registers all 48+ unique routes in the command palette and role nav', () => {
+  it('registers at least 48 unique command palette routes', () => {
     const paths = ALL_COMMAND_ROUTES.map((r) => r.path);
     for (const path of paths) expect(path).toMatch(/^\//);
     expect(new Set(paths).size).toBe(paths.length);
     expect(paths.length).toBeGreaterThanOrEqual(48);
-    expect(ROLE_NAVIGATION.visitor.length).toBeGreaterThan(0);
-    expect(ROLE_NAVIGATION.host.length).toBeGreaterThan(0);
-    expect(ROLE_NAVIGATION.security.length).toBeGreaterThan(0);
-    expect(ROLE_NAVIGATION.lab.length).toBeGreaterThan(0);
-    expect(ROLE_NAVIGATION.admin.length).toBeGreaterThan(0);
+  });
+
+  it.each(['visitor', 'host', 'security', 'lab', 'admin'] as const)('checks the %s navigation groups and links', (role) => {
+    const groups = ROLE_NAVIGATION[role];
+    expect(groups.length).toBeGreaterThan(0);
+    const destinations = new Set<string>();
+    for (const group of groups) {
+      expect(group.items.length, group.title).toBeGreaterThan(0);
+      for (const { label, to } of group.items) {
+        expect(label.trim(), to).not.toBe('');
+        if (to !== '/help') expect(to, to).toMatch(new RegExp('^/' + role + '(/|$)'));
+        expect(destinations.has(to), to).toBe(false);
+        destinations.add(to);
+      }
+    }
   });
 });
